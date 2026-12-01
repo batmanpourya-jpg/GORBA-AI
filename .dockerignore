@@ -1,0 +1,15 @@
+node_modules
+.next
+db/media
+db/custom.db
+db/custom.db-journal
+.env
+upload
+download
+scripts/*.png
+scripts/*.jpg
+scripts/video-test
+scripts/kf-test
+scripts/kf-test2
+*.log
+.DS_Store
